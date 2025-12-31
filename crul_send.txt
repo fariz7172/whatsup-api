@@ -1,0 +1,1 @@
+curl -X POST http://localhost:3001/send-message -H "Content-Type: application/json" -d "{\"number\": \"6281280965725\", \"message\": \"Tes Aplikasi!\"}"
